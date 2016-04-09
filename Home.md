@@ -15,3 +15,6 @@ Practice Java 7
 
 ## [java8](https://github.com/shooeugenesea/study-practice/tree/java8)
 Practice Java 8
+
+## [groovy-eclipse](https://github.com/shooeugenesea/study-practice/tree/groovy-eclipse)
+A practice to use Maven+Java+Groovy in Eclipse
